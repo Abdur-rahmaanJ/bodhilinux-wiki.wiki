@@ -49,7 +49,7 @@ Tizen explains some of the advantages of EFL [here](https://docs.tizen.org/appli
 
 ## Lib and docs
 
-EFL is a C lib [git repo here](https://git.enlightenment.org/core/efl.git/). Version body uses: https://www.enlightenment.org/develop/legacy/api/c/start
+EFL is a C lib [git repo here](https://git.enlightenment.org/core/efl.git/). Version bodhi uses: https://www.enlightenment.org/develop/legacy/api/c/start
 
 ## Python binding
 
