@@ -76,6 +76,8 @@ Install instructions: https://git.enlightenment.org/bindings/python/python-efl.g
 
 Make sure both efl and python-efl have same version
 
+Install cython
+
 Install python3-dev (or python3.9-dev etc)
 
 Install python-dbus-dev
