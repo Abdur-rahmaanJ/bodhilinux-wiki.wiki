@@ -71,3 +71,4 @@ Bodhi-dev on github: https://github.com/BodhiDev
 ---
 
 [EFL presentation](https://www.youtube.com/watch?v=C7Gb6_EzFiU)
+Install instructions: https://git.enlightenment.org/bindings/python/python-efl.git/tree/INSTALL
