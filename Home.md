@@ -71,4 +71,5 @@ Bodhi-dev on github: https://github.com/BodhiDev
 ---
 
 [EFL presentation](https://www.youtube.com/watch?v=C7Gb6_EzFiU)
+Install efl on ubuntu-based systems: https://www.enlightenment.org/docs/distros/ubuntu-start.md (install lua-jit dev manually)
 Install instructions: https://git.enlightenment.org/bindings/python/python-efl.git/tree/INSTALL
