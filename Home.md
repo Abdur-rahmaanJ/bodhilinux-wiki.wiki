@@ -51,33 +51,22 @@ Tizen explains some of the advantages of EFL [here](https://docs.tizen.org/appli
 
 EFL is a C lib [git repo here](https://git.enlightenment.org/core/efl.git/). Version bodhi uses: https://www.enlightenment.org/develop/legacy/api/c/start
 
+[EFL presentation](https://www.youtube.com/watch?v=C7Gb6_EzFiU)
+
 ## Python binding
 
-A Python binding is available which Bodhi makes use of. [Git repo](https://git.enlightenment.org/bindings/python/python-efl.git/tree/)
+Make sure both efl and python-efl have same version (download both same vers):
 
-Install:
+https://download.enlightenment.org/rel/libs/efl/
 
-```
-sudo apt install python3-efl 
-```
+https://download.enlightenment.org/rel/bindings/python/
 
-Note: for the c code to compile you need libefl-dev in bodhi
-(as well as the usual build tools like gcc automake and so on)
 
-Examples: https://git.enlightenment.org/bindings/python/python-efl.git/tree/examples | https://git.enlightenment.org/core/efl.git/tree/src/examples
-
-Bodhi-dev on github: https://github.com/BodhiDev
-
----
-
-[EFL presentation](https://www.youtube.com/watch?v=C7Gb6_EzFiU)
-Install efl on ubuntu-based systems: https://www.enlightenment.org/docs/distros/ubuntu-start.md (install lua-jit dev manually)
-Install instructions: https://git.enlightenment.org/bindings/python/python-efl.git/tree/INSTALL
-
-Make sure both efl and python-efl have same version
+Install efl on ubuntu-based systems: https://www.enlightenment.org/docs/distros/ubuntu-start.md (install lua-jit dev manually, sudo apt install libluajit-5.1-dev)
+Install instructions for py bindings: https://git.enlightenment.org/bindings/python/python-efl.git/tree/INSTALL
 
 Install cython
 
-Install python3-dev (or python3.9-dev etc)
+Install python3-dev (or python3.9-dev etc) (python.h error)
 
 Install python-dbus-dev
