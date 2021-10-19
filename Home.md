@@ -70,3 +70,8 @@ Install cython
 Install python3-dev (or python3.9-dev etc) (python.h error)
 
 Install python-dbus-dev
+
+here's an article
+
+https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
+
