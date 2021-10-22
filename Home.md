@@ -75,3 +75,26 @@ here's an article
 
 https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
 
+## Tutorials
+
+Jeff Hoogland's tutos updated
+
+Here's Jeff's tutorials updated:
+
+https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
+
+https://www.pythonkitchen.com/python-efl-1/
+
+https://www.pythonkitchen.com/python-efl-2/
+
+https://www.pythonkitchen.com/python-efl-3/
+
+https://www.pythonkitchen.com/python-efl-4/
+
+https://www.pythonkitchen.com/python-efl-5/
+
+https://www.pythonkitchen.com/python-efl-6/
+
+https://www.pythonkitchen.com/python-efl-7/
+
+https://www.pythonkitchen.com/python-efl-8/
