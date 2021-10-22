@@ -77,8 +77,6 @@ https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
 
 ## Tutorials
 
-Jeff Hoogland's tutos updated
-
 Here's Jeff's tutorials updated:
 
 https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
