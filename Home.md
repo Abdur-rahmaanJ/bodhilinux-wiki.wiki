@@ -75,6 +75,8 @@ here's an article
 
 https://www.pythonkitchen.com/how-to-install-python-efl-on-ubuntu-or-linux-mint/
 
+https://www.slideshare.net/badaindonesia/why-is-efl-used-on-tizen
+
 ## Tutorials
 
 Here's Jeff's tutorials updated:
